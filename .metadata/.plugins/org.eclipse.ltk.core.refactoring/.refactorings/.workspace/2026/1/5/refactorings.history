@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Move 0 source folders to &apos;main&apos;&#x0D;&#x0A;- Destination element: &apos;main&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move source folders" flags="6" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveRoots" roots="0" stamp="1769496228354" target="/booking-service/src/main" version="1.0"/>&#x0A;<refactoring comment="Copy Project &apos;booking-service&apos;" description="Copy Project &apos;booking-service&apos;" destination="E:/CDAC_Project" element="/booking-service" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="Payment-service" stamp="1769520204214"/>
+</session>

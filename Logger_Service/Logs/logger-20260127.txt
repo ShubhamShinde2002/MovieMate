@@ -1,0 +1,74 @@
+2026-01-27 19:47:13.334 +05:30 [INF] Now listening on: http://localhost:5141
+2026-01-27 19:47:13.363 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-27 19:47:13.363 +05:30 [INF] Hosting environment: Development
+2026-01-27 19:47:13.363 +05:30 [INF] Content root path: R:\DAC Project\AuctionHive\Logger_Service
+2026-01-27 19:48:32.436 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5141/swagger/index.html - null null
+2026-01-27 19:48:32.537 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5141/swagger/index.html - 200 null text/html;charset=utf-8 102.7356ms
+2026-01-27 19:48:32.738 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5141/swagger/v1/swagger.json - null null
+2026-01-27 19:48:32.783 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5141/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 45.3796ms
+2026-01-27 19:48:44.863 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json 8
+2026-01-27 19:48:44.870 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:48:44.891 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 19:48:44.912 +05:30 [INF] LOG RECEIVED: {"ValueKind":"String","$type":"JsonElement"}
+2026-01-27 19:48:44.916 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 19:48:44.919 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 24.3749ms
+2026-01-27 19:48:44.919 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:48:44.919 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 55.9264ms
+2026-01-27 19:50:22.321 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json 15
+2026-01-27 19:50:22.321 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:22.321 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 19:50:22.322 +05:30 [INF] LOG RECEIVED: {"ValueKind":"String","$type":"JsonElement"}
+2026-01-27 19:50:22.323 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 19:50:22.323 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 1.749ms
+2026-01-27 19:50:22.323 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:22.323 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 2.8665ms
+2026-01-27 19:50:39.168 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json 15
+2026-01-27 19:50:39.168 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:39.169 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 19:50:39.169 +05:30 [INF] LOG RECEIVED: {"ValueKind":"String","$type":"JsonElement"}
+2026-01-27 19:50:39.169 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 19:50:39.169 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 0.3305ms
+2026-01-27 19:50:39.169 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:39.169 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 0.952ms
+2026-01-27 19:50:40.045 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json 15
+2026-01-27 19:50:40.045 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:40.045 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 19:50:40.045 +05:30 [INF] LOG RECEIVED: {"ValueKind":"String","$type":"JsonElement"}
+2026-01-27 19:50:40.045 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 19:50:40.045 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 0.3914ms
+2026-01-27 19:50:40.045 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:50:40.046 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 0.9305ms
+2026-01-27 19:56:42.410 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json 140
+2026-01-27 19:56:42.410 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:56:42.410 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 19:56:42.411 +05:30 [INF] LOG RECEIVED: {"ValueKind":"Object","$type":"JsonElement"}
+2026-01-27 19:56:42.411 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 19:56:42.411 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 0.9598ms
+2026-01-27 19:56:42.411 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 19:56:42.411 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 1.5675ms
+2026-01-27 20:08:07.576 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json null
+2026-01-27 20:08:07.577 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 20:08:07.578 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 20:08:07.598 +05:30 [INF] LOG RECEIVED: {"ValueKind":"Object","$type":"JsonElement"}
+2026-01-27 20:08:07.598 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 20:08:07.599 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 20.8334ms
+2026-01-27 20:08:07.599 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 20:08:07.600 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 23.4913ms
+2026-01-27 20:11:29.381 +05:30 [INF] Application is shutting down...
+2026-01-27 20:19:52.036 +05:30 [INF] Now listening on: http://localhost:5141
+2026-01-27 20:19:52.072 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-27 20:19:52.074 +05:30 [INF] Hosting environment: Development
+2026-01-27 20:19:52.076 +05:30 [INF] Content root path: R:\DAC Project\AuctionHive\Logger_Service
+2026-01-27 20:20:00.094 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5141/swagger/index.html - null null
+2026-01-27 20:20:00.214 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5141/swagger/index.html - 200 null text/html;charset=utf-8 132.8753ms
+2026-01-27 20:20:00.388 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5141/swagger/v1/swagger.json - null null
+2026-01-27 20:20:00.442 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5141/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 53.4533ms
+2026-01-27 20:20:42.067 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5141/api/logs - application/json null
+2026-01-27 20:20:42.075 +05:30 [INF] Executing endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 20:20:42.094 +05:30 [INF] Route matched with {action = "CreateLog", controller = "Logs"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateLog(System.Object) on controller Logger_Service.Controllers.LogsController (Logger_Service).
+2026-01-27 20:20:42.121 +05:30 [INF] LOG RECEIVED: {"ValueKind":"Object","$type":"JsonElement"}
+2026-01-27 20:20:42.130 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-01-27 20:20:42.133 +05:30 [INF] Executed action Logger_Service.Controllers.LogsController.CreateLog (Logger_Service) in 34.1654ms
+2026-01-27 20:20:42.135 +05:30 [INF] Executed endpoint 'Logger_Service.Controllers.LogsController.CreateLog (Logger_Service)'
+2026-01-27 20:20:42.136 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5141/api/logs - 200 0 null 69.1169ms
+2026-01-27 20:35:24.968 +05:30 [INF] Application is shutting down...

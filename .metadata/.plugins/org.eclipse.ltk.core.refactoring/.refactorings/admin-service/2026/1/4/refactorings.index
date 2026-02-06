@@ -1,0 +1,33 @@
+1769001812596	Rename package 'com.mtb.user_service'
+1769001868119	Rename package 'com.mtb.admin_service'
+1769002103040	Rename package 'com.mtb.admin_services'
+1769002124631	Rename package 'com.mtb.user_service.controller'
+1769002143559	Rename package 'com.mtb.user_service.dto.request'
+1769002157173	Rename package 'com.mtb.user_service.dto.response'
+1769002169524	Rename package 'com.mtb.user_service.entities'
+1769002179624	Rename package 'com.mtb.user_service.repository'
+1769002192896	Rename package 'com.mtb.user_service.security'
+1769002203373	Rename package 'com.mtb.user_service.service'
+1769002217273	Rename package 'com.mtb.user_service.utils'
+1769002263211	Rename type 'UserServiceApplication'
+1769002298577	Rename type 'UserController'
+1769002337743	Rename type 'UserRegisterDTO'
+1769002347512	Rename type 'UserSignInDTO'
+1769002358146	Rename type 'UserUpdateDTO'
+1769002376755	Rename type 'UserDetailsDTO'
+1769002407978	Rename type 'User'
+1769016766574	Delete element
+1769016771353	Delete element
+1769016776167	Delete element
+1769017846691	Delete element
+1769018339642	Delete element
+1769018360718	Delete element
+1769018366358	Delete element
+1769018371247	Delete element
+1769019031749	Delete element
+1769075747806	Delete element
+1769075800987	Delete element
+1769075844683	Rename type 'UserService'
+1769076108111	Rename type 'UserServiceImpl'
+1769076363601	Rename compilation unit 'AminServiceImpl.java'
+1769083085111	Delete element
